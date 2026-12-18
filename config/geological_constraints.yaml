@@ -1,0 +1,14 @@
+# Geological constraints are intentionally disabled until approved per-area values are supplied.
+schema_version: 1
+enabled: false
+purpose: auxiliary_projection_only
+# Required before enabling:
+# areas:
+#   1:
+#     vertical_axis: depth_from_reference
+#     favorable_intervals: []
+#     background_weight: 1.0
+#     transition_width_m: 0.0
+#     overlap_policy: error
+#     tune_from_target: false
+#     source: ""
