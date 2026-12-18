@@ -39,5 +39,17 @@ __pycache__/
 .venv/
 venv/
 
+# 结果目录与报告文档不纳入版本库
+figure/
+figures_thickness/
+_preview/
+codex-session-*.md
+docs/HANDOFF.md
+docs/FIGURE_ANALYSIS_GUIDE.md
+docs/*audit*.md
+docs/*report*.md
+docs/ordered_voxel_corrections.md
+docs/sedimentary_soft_constraint_experiment.md
+
 # 例外：编辑器配置
 !.vscode/settings.json
