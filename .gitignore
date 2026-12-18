@@ -50,6 +50,7 @@ docs/*audit*.md
 docs/*report*.md
 docs/ordered_voxel_corrections.md
 docs/sedimentary_soft_constraint_experiment.md
+docs/sheet7_dual_prior.md
 
 # 例外：编辑器配置
 !.vscode/settings.json
